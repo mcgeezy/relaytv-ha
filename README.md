@@ -116,7 +116,7 @@ From the integration **options** you can also configure:
 
 ## Send links from your phone
 
-Add this automation to relay links shared from the Home Assistant mobile app
+Add this automation to relay links shared to the Home Assistant mobile app
 straight to the TV:
 
 ```yaml
