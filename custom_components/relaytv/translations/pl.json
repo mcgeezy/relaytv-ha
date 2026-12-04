@@ -1,0 +1,53 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Połącz z RelayTV",
+        "description": "Dodaj serwer RelayTV dostępny z Home Assistant.",
+        "data": {
+          "base_url": "Adres serwera RelayTV",
+          "server_name": "Nazwa",
+          "api_token": "Token API (opcjonalnie)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Zaktualizuj uwierzytelnianie RelayTV",
+        "description": "Wprowadź token API skonfigurowany na serwerze RelayTV.",
+        "data": {
+          "api_token": "Token API"
+        }
+      },
+      "reconfigure": {
+        "title": "Zmień konfigurację RelayTV",
+        "description": "Zaktualizuj ustawienia połączenia i uwierzytelniania RelayTV.",
+        "data": {
+          "base_url": "Adres serwera RelayTV",
+          "server_name": "Nazwa",
+          "api_token": "Token API (opcjonalnie)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "Wprowadź prawidłowy bazowy adres URL RelayTV (HTTP lub HTTPS) bez danych uwierzytelniających, parametrów zapytania ani fragmentu.",
+      "missing_name": "Wprowadź nazwę.",
+      "cannot_connect": "Nie można połączyć się z RelayTV.",
+      "invalid_auth": "Token API RelayTV został odrzucony.",
+      "unknown": "Nieoczekiwany błąd podczas łączenia z RelayTV.",
+      "already_configured": "Ten serwer RelayTV jest już skonfigurowany."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Panel boczny",
+        "description": "Wybierz sposób działania panelu bocznego oraz opcjonalne mapowania czujnika na strumień.",
+        "data": {
+          "panel_enabled": "Włącz panel boczny",
+          "panel_target_entry_id": "Serwer wyświetlany w panelu bocznym",
+          "sensor_stream_mappings": "Mapowania czujnika na strumień"
+        }
+      }
+    }
+  }
+}

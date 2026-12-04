@@ -1,0 +1,53 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "RelayTV に接続",
+        "description": "Home Assistant からアクセスできる RelayTV サーバーを追加します。",
+        "data": {
+          "base_url": "RelayTV サーバーのアドレス",
+          "server_name": "名前",
+          "api_token": "API トークン（任意）"
+        }
+      },
+      "reauth_confirm": {
+        "title": "RelayTV の認証を更新",
+        "description": "RelayTV サーバーに設定されている API トークンを入力してください。",
+        "data": {
+          "api_token": "API トークン"
+        }
+      },
+      "reconfigure": {
+        "title": "RelayTV を再設定",
+        "description": "RelayTV の接続設定と認証設定を更新します。",
+        "data": {
+          "base_url": "RelayTV サーバーのアドレス",
+          "server_name": "名前",
+          "api_token": "API トークン（任意）"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "認証情報、クエリパラメーター、フラグメントを含まない、有効な HTTP または HTTPS の RelayTV ベース URL を入力してください。",
+      "missing_name": "名前を入力してください。",
+      "cannot_connect": "RelayTV に接続できません。",
+      "invalid_auth": "RelayTV の API トークンが拒否されました。",
+      "unknown": "RelayTV への接続中に予期しないエラーが発生しました。",
+      "already_configured": "この RelayTV サーバーはすでに設定されています。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "サイドバーパネル",
+        "description": "サイドバーの動作と、任意のセンサーとストリームの対応付けを選択します。",
+        "data": {
+          "panel_enabled": "サイドバーパネルを有効にする",
+          "panel_target_entry_id": "サイドバーに表示するサーバー",
+          "sensor_stream_mappings": "センサーとストリームの対応付け"
+        }
+      }
+    }
+  }
+}

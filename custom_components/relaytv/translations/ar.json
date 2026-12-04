@@ -1,0 +1,53 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "الاتصال بـ RelayTV",
+        "description": "أضف خادم RelayTV يمكن الوصول إليه من Home Assistant.",
+        "data": {
+          "base_url": "عنوان خادم RelayTV",
+          "server_name": "الاسم",
+          "api_token": "رمز API (اختياري)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "تحديث مصادقة RelayTV",
+        "description": "أدخل رمز API المُعدّ على خادم RelayTV.",
+        "data": {
+          "api_token": "رمز API"
+        }
+      },
+      "reconfigure": {
+        "title": "إعادة تكوين RelayTV",
+        "description": "حدّث إعدادات الاتصال والمصادقة لـ RelayTV.",
+        "data": {
+          "base_url": "عنوان خادم RelayTV",
+          "server_name": "الاسم",
+          "api_token": "رمز API (اختياري)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "أدخل عنوان URL أساسيًا صالحًا لـ RelayTV بصيغة HTTP أو HTTPS دون بيانات اعتماد أو معلمات استعلام أو جزء.",
+      "missing_name": "الرجاء إدخال اسم.",
+      "cannot_connect": "تعذّر الاتصال بـ RelayTV.",
+      "invalid_auth": "تم رفض رمز API الخاص بـ RelayTV.",
+      "unknown": "حدث خطأ غير متوقع أثناء الاتصال بـ RelayTV.",
+      "already_configured": "تم تكوين خادم RelayTV هذا بالفعل."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "اللوحة الجانبية",
+        "description": "اختر سلوك اللوحة الجانبية وعمليات ربط المستشعر بالبث الاختيارية.",
+        "data": {
+          "panel_enabled": "تمكين اللوحة الجانبية",
+          "panel_target_entry_id": "الخادم المعروض في الشريط الجانبي",
+          "sensor_stream_mappings": "عمليات ربط المستشعر بالبث"
+        }
+      }
+    }
+  }
+}

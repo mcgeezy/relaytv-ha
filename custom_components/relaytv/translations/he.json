@@ -1,0 +1,53 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "התחברות ל-RelayTV",
+        "description": "הוסף שרת RelayTV הנגיש מ-Home Assistant.",
+        "data": {
+          "base_url": "כתובת שרת RelayTV",
+          "server_name": "שם",
+          "api_token": "אסימון API (אופציונלי)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "עדכון האימות של RelayTV",
+        "description": "הזן את אסימון ה-API שהוגדר בשרת RelayTV.",
+        "data": {
+          "api_token": "אסימון API"
+        }
+      },
+      "reconfigure": {
+        "title": "הגדרה מחדש של RelayTV",
+        "description": "עדכן את הגדרות החיבור והאימות של RelayTV.",
+        "data": {
+          "base_url": "כתובת שרת RelayTV",
+          "server_name": "שם",
+          "api_token": "אסימון API (אופציונלי)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "הזן כתובת URL בסיסית תקינה של RelayTV ב-HTTP או HTTPS, ללא פרטי הזדהות, פרמטרי שאילתה או קטע (fragment).",
+      "missing_name": "נא להזין שם.",
+      "cannot_connect": "לא ניתן להתחבר ל-RelayTV.",
+      "invalid_auth": "אסימון ה-API של RelayTV נדחה.",
+      "unknown": "אירעה שגיאה בלתי צפויה בעת ההתחברות ל-RelayTV.",
+      "already_configured": "שרת RelayTV זה כבר מוגדר."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "לוח צד",
+        "description": "בחר את התנהגות לוח הצד ואת המיפויים האופציונליים בין חיישן לשידור.",
+        "data": {
+          "panel_enabled": "הפעל לוח צד",
+          "panel_target_entry_id": "השרת המוצג בסרגל הצד",
+          "sensor_stream_mappings": "מיפויי חיישן לשידור"
+        }
+      }
+    }
+  }
+}

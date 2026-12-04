@@ -1,0 +1,53 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectar ao RelayTV",
+        "description": "Adicione um servidor RelayTV acessível pelo Home Assistant.",
+        "data": {
+          "base_url": "Endereço do servidor RelayTV",
+          "server_name": "Nome",
+          "api_token": "Token de API (opcional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Atualizar a autenticação do RelayTV",
+        "description": "Insira o token de API configurado no servidor RelayTV.",
+        "data": {
+          "api_token": "Token de API"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar o RelayTV",
+        "description": "Atualize a conexão e as configurações de autenticação do RelayTV.",
+        "data": {
+          "base_url": "Endereço do servidor RelayTV",
+          "server_name": "Nome",
+          "api_token": "Token de API (opcional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "Insira uma URL base HTTP ou HTTPS do RelayTV válida, sem credenciais, parâmetros de consulta ou fragmento.",
+      "missing_name": "Insira um nome.",
+      "cannot_connect": "Não foi possível conectar ao RelayTV.",
+      "invalid_auth": "O token de API do RelayTV foi rejeitado.",
+      "unknown": "Erro inesperado ao conectar ao RelayTV.",
+      "already_configured": "Este servidor RelayTV já está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Painel lateral",
+        "description": "Escolha o comportamento do painel lateral e os mapeamentos opcionais de sensor para stream.",
+        "data": {
+          "panel_enabled": "Ativar painel lateral",
+          "panel_target_entry_id": "Servidor exibido na barra lateral",
+          "sensor_stream_mappings": "Mapeamentos de sensor para stream"
+        }
+      }
+    }
+  }
+}

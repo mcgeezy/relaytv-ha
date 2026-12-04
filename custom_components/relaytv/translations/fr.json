@@ -1,0 +1,53 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Se connecter à RelayTV",
+        "description": "Ajoutez un serveur RelayTV accessible depuis Home Assistant.",
+        "data": {
+          "base_url": "Adresse du serveur RelayTV",
+          "server_name": "Nom",
+          "api_token": "Jeton d’API (facultatif)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Mettre à jour l’authentification RelayTV",
+        "description": "Saisissez le jeton d’API configuré sur le serveur RelayTV.",
+        "data": {
+          "api_token": "Jeton d’API"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurer RelayTV",
+        "description": "Mettez à jour la connexion et les paramètres d’authentification de RelayTV.",
+        "data": {
+          "base_url": "Adresse du serveur RelayTV",
+          "server_name": "Nom",
+          "api_token": "Jeton d’API (facultatif)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "Saisissez une URL de base HTTP ou HTTPS RelayTV valide, sans identifiants, paramètres de requête ni fragment.",
+      "missing_name": "Veuillez saisir un nom.",
+      "cannot_connect": "Impossible de se connecter à RelayTV.",
+      "invalid_auth": "Le jeton d’API RelayTV a été rejeté.",
+      "unknown": "Erreur inattendue lors de la connexion à RelayTV.",
+      "already_configured": "Ce serveur RelayTV est déjà configuré."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Panneau latéral",
+        "description": "Choisissez le comportement du panneau latéral et les associations facultatives capteur-flux.",
+        "data": {
+          "panel_enabled": "Activer le panneau latéral",
+          "panel_target_entry_id": "Serveur affiché dans la barre latérale",
+          "sensor_stream_mappings": "Associations capteur-flux"
+        }
+      }
+    }
+  }
+}
