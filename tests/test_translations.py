@@ -32,7 +32,11 @@ def _flatten(data, prefix=""):
 
 
 def test_strings_match_english() -> None:
-    assert _load(STRINGS) == _load(COMPONENT / "translations" / "en.json")
+    strings = _load(STRINGS)
+    assert strings == _load(COMPONENT / "translations" / "en.json")
+    assert {"already_configured", "reauth_successful", "reconfigure_successful"} <= set(
+        strings.get("config", {}).get("abort", {})
+    )
 
 
 def test_expected_locales_present() -> None:

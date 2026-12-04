@@ -35,6 +35,11 @@
       "invalid_auth": "אסימון ה-API של RelayTV נדחה.",
       "unknown": "אירעה שגיאה בלתי צפויה בעת ההתחברות ל-RelayTV.",
       "already_configured": "שרת RelayTV זה כבר מוגדר."
+    },
+    "abort": {
+      "already_configured": "שרת RelayTV זה כבר מוגדר.",
+      "reauth_successful": "האימות מחדש הצליח.",
+      "reconfigure_successful": "שינוי ההגדרות הצליח."
     }
   },
   "options": {

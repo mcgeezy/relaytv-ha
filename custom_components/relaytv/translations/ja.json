@@ -35,6 +35,11 @@
       "invalid_auth": "RelayTV の API トークンが拒否されました。",
       "unknown": "RelayTV への接続中に予期しないエラーが発生しました。",
       "already_configured": "この RelayTV サーバーはすでに設定されています。"
+    },
+    "abort": {
+      "already_configured": "この RelayTV サーバーはすでに設定されています。",
+      "reauth_successful": "再認証に成功しました。",
+      "reconfigure_successful": "再設定に成功しました。"
     }
   },
   "options": {

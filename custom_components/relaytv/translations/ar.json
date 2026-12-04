@@ -35,6 +35,11 @@
       "invalid_auth": "تم رفض رمز API الخاص بـ RelayTV.",
       "unknown": "حدث خطأ غير متوقع أثناء الاتصال بـ RelayTV.",
       "already_configured": "تم تكوين خادم RelayTV هذا بالفعل."
+    },
+    "abort": {
+      "already_configured": "خادم RelayTV هذا مُعدّ بالفعل.",
+      "reauth_successful": "نجحت إعادة المصادقة.",
+      "reconfigure_successful": "نجحت إعادة الإعداد."
     }
   },
   "options": {

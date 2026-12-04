@@ -35,6 +35,11 @@
       "invalid_auth": "Se rechazó el token de API de RelayTV.",
       "unknown": "Error inesperado al conectar con RelayTV.",
       "already_configured": "Este servidor RelayTV ya está configurado."
+    },
+    "abort": {
+      "already_configured": "Este servidor RelayTV ya está configurado.",
+      "reauth_successful": "La reautenticación se completó correctamente.",
+      "reconfigure_successful": "La reconfiguración se completó correctamente."
     }
   },
   "options": {
