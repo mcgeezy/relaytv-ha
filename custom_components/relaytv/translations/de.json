@@ -1,0 +1,58 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit RelayTV verbinden",
+        "description": "Füge einen RelayTV-Server hinzu, der von Home Assistant aus erreichbar ist.",
+        "data": {
+          "base_url": "RelayTV-Serveradresse",
+          "server_name": "Name",
+          "api_token": "API-Token (optional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "RelayTV-Authentifizierung aktualisieren",
+        "description": "Gib das auf dem RelayTV-Server konfigurierte API-Token ein.",
+        "data": {
+          "api_token": "API-Token"
+        }
+      },
+      "reconfigure": {
+        "title": "RelayTV neu konfigurieren",
+        "description": "Aktualisiere die Verbindungs- und Authentifizierungseinstellungen von RelayTV.",
+        "data": {
+          "base_url": "RelayTV-Serveradresse",
+          "server_name": "Name",
+          "api_token": "API-Token (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "Gib eine gültige HTTP- oder HTTPS-Basis-URL für RelayTV ohne Zugangsdaten, Abfrageparameter oder Fragment ein.",
+      "missing_name": "Bitte gib einen Namen ein.",
+      "cannot_connect": "Verbindung zu RelayTV nicht möglich.",
+      "invalid_auth": "Das RelayTV-API-Token wurde abgelehnt.",
+      "unknown": "Unerwarteter Fehler beim Verbinden mit RelayTV.",
+      "already_configured": "Dieser RelayTV-Server ist bereits konfiguriert."
+    },
+    "abort": {
+      "already_configured": "Dieser RelayTV-Server ist bereits konfiguriert.",
+      "reauth_successful": "Erneute Authentifizierung war erfolgreich.",
+      "reconfigure_successful": "Neukonfiguration war erfolgreich."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Seitenleistenbereich",
+        "description": "Lege das Verhalten der Seitenleiste und optionale Zuordnungen von Sensor zu Stream fest.",
+        "data": {
+          "panel_enabled": "Seitenleistenbereich aktivieren",
+          "panel_target_entry_id": "In der Seitenleiste angezeigter Server",
+          "sensor_stream_mappings": "Zuordnungen von Sensor zu Stream"
+        }
+      }
+    }
+  }
+}

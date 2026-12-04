@@ -1,0 +1,58 @@
+{
+  "title": "RelayTV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectar con RelayTV",
+        "description": "Añade un servidor RelayTV accesible desde Home Assistant.",
+        "data": {
+          "base_url": "Dirección del servidor RelayTV",
+          "server_name": "Nombre",
+          "api_token": "Token de API (opcional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Actualizar la autenticación de RelayTV",
+        "description": "Introduce el token de API configurado en el servidor RelayTV.",
+        "data": {
+          "api_token": "Token de API"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar RelayTV",
+        "description": "Actualiza la conexión y los ajustes de autenticación de RelayTV.",
+        "data": {
+          "base_url": "Dirección del servidor RelayTV",
+          "server_name": "Nombre",
+          "api_token": "Token de API (opcional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_base_url": "Introduce una URL base HTTP o HTTPS de RelayTV válida, sin credenciales, parámetros de consulta ni fragmento.",
+      "missing_name": "Introduce un nombre.",
+      "cannot_connect": "No se puede conectar con RelayTV.",
+      "invalid_auth": "Se rechazó el token de API de RelayTV.",
+      "unknown": "Error inesperado al conectar con RelayTV.",
+      "already_configured": "Este servidor RelayTV ya está configurado."
+    },
+    "abort": {
+      "already_configured": "Este servidor RelayTV ya está configurado.",
+      "reauth_successful": "La reautenticación se completó correctamente.",
+      "reconfigure_successful": "La reconfiguración se completó correctamente."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Panel lateral",
+        "description": "Elige el comportamiento del panel lateral y las asignaciones opcionales de sensor a transmisión.",
+        "data": {
+          "panel_enabled": "Activar panel lateral",
+          "panel_target_entry_id": "Servidor mostrado en la barra lateral",
+          "sensor_stream_mappings": "Asignaciones de sensor a transmisión"
+        }
+      }
+    }
+  }
+}

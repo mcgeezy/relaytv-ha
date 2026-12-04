@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0
+
+- Add config-flow and options-flow translations across all nine RelayTV
+  languages (`en`, `es`, `de`, `fr`, `pt-BR`, `pt`, `ja`, `pl`, `ar`, and `he`).
+- Add `config.abort` translations (`already_configured`, `reauth_successful`,
+  and `reconfigure_successful`) across `strings.json` and all locale catalogs.
+- Add automated BCP-47 filename, key-tree, and placeholder parity checks in
+  `tests/test_translations.py`.
+
 ## 0.6.1
 
 - Redact IP camera and NVR credential query parameters (`user`, `username`,

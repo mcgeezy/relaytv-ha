@@ -1,41 +1,40 @@
-# RelayTV HA 0.6.1
+# RelayTV HA 0.7.0
 
-Tighten media URL credential redaction for shared RTSP/RTSPS IP camera and NVR
-feeds and document temporary doorbell/camera playback interruptions. It requires
-Home Assistant 2026.7 or newer.
+Localize RelayTV Home Assistant setup, reauthentication, reconfiguration, and
+sidebar options across all nine supported RelayTV languages. It requires Home
+Assistant 2026.7 or newer.
 
 ## Highlights
 
-- Sync `_SENSITIVE_QUERY_KEYS` in `url_utils.py` with RelayTV server's
-  `public_media.py` by redacting `user`, `username`, `usr`, `pass`, `passwd`,
-  `password`, and `pwd` query parameters alongside embedded userinfo on
-  `rtsp://`, `rtsps://`, and `http(s)://` media URLs.
-- Keep RelayTV server base URL normalization strictly restricted to `http` and
-  `https`.
-- Document a `relaytv.play_temporary` service example for 15-second RTSP
-  camera/doorbell interruptions that automatically resume prior playback.
+- Add complete config-flow and options-flow translations for Spanish (`es`),
+  German (`de`), French (`fr`), Brazilian and generic Portuguese (`pt-BR`,
+  `pt`), Japanese (`ja`), Polish (`pl`), Arabic (`ar`), and Hebrew (`he`)
+  alongside English (`en`).
+- Add localized `config.abort` messages (`already_configured`,
+  `reauth_successful`, and `reconfigure_successful`) across `strings.json` and
+  all translation files.
+- Enforce `strings.json` / `en.json` parity, BCP-47 translation filenames, exact
+  key-tree parity, and `{placeholder}` parity in automated CI tests.
 
 ## Compatibility and deployment
 
 - Existing configuration and optional API tokens are reused without migration.
 - The minimum supported Home Assistant version remains 2026.7.
-- Pair with RelayTV server `0.13.0` or newer to play `rtsp://` and `rtsps://`
-  camera/NVR/restream links via `media_player.play_media` and
-  `relaytv.play_temporary`.
+- Pair with RelayTV server `0.14.0` or newer for full nine-language `/ui` and TV
+  surface localization.
 
 Breaking changes: None.
 
 ## Verification
 
-- Unit tests in `tests/test_url_utils.py` verify embedded userinfo and all
-  seven camera auth query keys are stripped from `rtsp://` and `rtsps://` URLs
-  while `normalize_base_url()` rejects non-HTTP(S) server URLs.
-- GitHub Actions CI (`Tests`, `Hassfest`, and `HACS validation`) runs the full
-  test suite and validates `manifest.json` before tagging.
+- All 98 automated tests and Ruff checks pass, including translation schema and
+  parity validation in `tests/test_translations.py`.
+- GitHub Actions CI (`Tests`, `Hassfest`, and `HACS validation`) validates the
+  translation catalogs and `manifest.json` before tagging.
 
 ## Upgrade
 
-Install 0.6.1 through HACS when published and restart Home Assistant. Existing
+Install 0.7.0 through HACS when published and restart Home Assistant. Existing
 entries and optional API tokens are reused without reconfiguration. The HACS
 archive remains flat, with `manifest.json` directly at its root for installation
 under `/config/custom_components/relaytv/`.
