@@ -78,12 +78,13 @@ polling available when neither push transport is healthy.
 
 ## Install in minutes
 
-### HACS
+### Home Assistant Marketplace / HACS
 
-1. Open **HACS** in Home Assistant.
-2. Add this repository as a custom repository with category **Integration**.
-3. Install **RelayTV** and restart Home Assistant.
-4. Add the integration from **Settings → Devices & Services → Add Integration**.
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=mcgeezy&repository=relaytv-ha&category=integration)
+
+1. Click the button above to add and open **RelayTV** in the Home Assistant **Marketplace** (or **HACS** on Home Assistant 2026.10 and earlier). To add it manually, add `https://github.com/mcgeezy/relaytv-ha` as a custom repository with category **Integration**.
+2. Download **RelayTV** and restart Home Assistant.
+3. Add the integration from **Settings → Devices & Services → Add Integration**.
 
 ### Manual
 
